@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flavors of the World Cooking</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <nav class="bg-white shadow-md fixed w-full z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    
+    <!-- Logo + Title -->
+    <div class="flex items-center space-x-3">
+      <img src="image/logo.png" alt="Logo" class="h-14 w-auto">
+      
+    </div>
+
+    <!-- Navigation Links -->
+    <ul class="hidden md:flex space-x-6 font-medium">
+      <li><a href="index.html" class="hover:text-orange-600">Home</a></li>
+      <!-- <li><a href="about.html" class="hover:text-orange-600">About</a></li>
+      <li><a href="schedule.html" class="hover:text-orange-600">Schedule</a></li>
+      <li><a href="contact.html" class="hover:text-orange-600">Contact</a></li> -->
+    </ul>
+
+  </div>
+</nav>
+<br><br><br><br><br><br>
+  <!-- Header
+  <header class="bg-white shadow-md py-6 text-center">
+    <img src="C:\Users\HP\OneDrive\Gambar\Screenshots\Screenshot 2025-02-09 110206.png" alt="Logo" class="mx-auto h-16">
+  </header> -->
+
+  <!-- Search Bar -->
+  <div class="max-w-md mx-auto mt-8 px-4">
+    <div class="relative">
+      <input type="text"
+             placeholder="Search Cuisine..."
+             onclick="toggleMenu()"
+             class="w-full px-4 py-2 rounded-full border focus:outline-none focus:ring-2 focus:ring-orange-400 cursor-pointer bg-white">
+
+            <!-- Dropdown Menu (Same List) -->
+            <ul id="menu" class="hidden absolute w-full bg-white mt-2 rounded-lg shadow-md border">
+
+                <li class="hover:bg-orange-100 px-4 py-2">
+                    <a href="indian.html">Indian</a>
+                </li>
+
+                <li class="hover:bg-orange-100 px-4 py-2">
+                    <a href="Chinese.html">Chinese</a>
+                </li>
+
+                <li class="hover:bg-orange-100 px-4 py-2">
+                    <a href="Mexican.html">Mexican</a>
+                </li>
+
+                <li class="hover:bg-orange-100 px-4 py-2">
+                    <a href="Canadian.html">Canadian</a>
+                </li>
+
+                <li class="hover:bg-orange-100 px-4 py-2">
+                    <a href="Punjabi.html">Punjabi</a>
+                </li>
+
+                <li class="hover:bg-orange-100 px-4 py-2">
+                    <a href="Tamil Nadu.html">Tamil Nadu</a>
+                </li>
+
+                <li class="hover:bg-orange-100 px-4 py-2">
+                    <a href="Bengali.html">Bengali</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+    <!-- Section Title -->
+  <h2 class="text-2xl font-bold text-center mt-10">
+    Live or Recorded Cooking Classes
+  </h2>
+
+  <!-- Live Classes Link -->
+  <div class="text-center mt-4">
+    <a href="https://www.youtube.com/watch?v=5PpppqMevR4"
+       target="_blank"
+       class="text-orange-500 font-semibold hover:underline">
+       Live Classes
+    </a>
+  </div>
+
+
+  <!-- Dish Grid -->
+  <div id="dishContainer"
+       class="max-w-6xl mx-auto mt-10 px-6 grid gap-8 sm:grid-cols-2 md:grid-cols-3">
+
+    <!-- Indian -->
+     
+     <a href="https://youtu.be/fbJs5ZYTrCQ?si=pnpaQncspuaeus-r" target="_blank"
+           class="block bg-white rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+          <img src="image/Biryani.jpg" class="w-full h-56 object-cover">
+          <div class="p-4 text-center font-semibold">
+            Biryani
+          </div>
+        </a>
+
+    <!-- South Indian -->
+     <a href=https://youtu.be/rJSICjc5s84?si=f7vaE_0wd7cEfPZK target="_blank"
+           class="block bg-white rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+          <img src="image/Masala Dosa.jpg" class="w-full h-56 object-cover">
+          <div class="p-4 text-center font-semibold">
+            Masala Dosa
+          </div>
+        </a>
+
+    <!-- Street -->
+
+     <a href="https://youtu.be/fOu3wB0Inx8?si=Ds2bnnesIQ5Q9CNq" target="_blank"
+           class="block bg-white rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+          <img src="image/Pani Puri.jpg" class="w-full h-56 object-cover">
+          <div class="p-4 text-center font-semibold">
+            Pani Puri
+          </div>
+        </a>
+      </div>
+
+  <!-- JavaScript -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("menu").classList.toggle("hidden");
+    }
+
+    function filterCuisine(type) {
+      let dishes = document.querySelectorAll(".dish");
+
+      dishes.forEach(dish => {
+        if (type === "all") {
+          dish.style.display = "block";
+        } else {
+          if (dish.classList.contains(type)) {
+            dish.style.display = "block";
+          } else {
+            dish.style.display = "none";
+          }
+        }
+      });
+
+      document.getElementById("menu").classList.add("hidden");
+    }
+  </script>
+
+</body>
+</html>

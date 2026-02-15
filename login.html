@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Flavors of the World</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-cover bg-center"
+      style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPXygmWNH3qnmyg8NNFnPvA8hcSjwgFqSxSA&s');">
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <!-- Login Container -->
+  <div class="relative bg-white/90 backdrop-blur-md shadow-xl rounded-2xl p-8 w-full max-w-md z-10">
+
+    <!-- Logo -->
+    <div class="text-center mb-6">
+      <img src="image/logo.png" alt="Logo" class="mx-auto h-20 mb-4">
+      <h2 class="text-2xl font-bold">Log in</h2>
+      <p class="text-gray-500 text-sm">to continue to Flavors Event</p>
+    </div>
+
+    <!-- Form -->
+    <form action="home1.html" class="space-y-4">
+
+      <div>
+        <label class="block text-sm font-medium mb-1">Username or Email</label>
+        <input type="text"
+               class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-orange-400 outline-none"
+               required>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1">Password</label>
+        <input type="password"
+               class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-orange-400 outline-none"
+               required>
+      </div>
+
+      <div class="text-right">
+        <a href="#" class="text-sm text-orange-500 hover:underline">
+          Forgot Password?
+        </a>
+      </div>
+
+      <button type="submit"
+              class="w-full bg-orange-500 hover:bg-orange-600 text-white py-2 rounded-lg font-semibold transition">
+        Log in
+      </button>
+
+    </form>
+
+    <p class="text-center text-sm mt-4">
+      New here?
+      <a href="#" class="text-orange-500 font-semibold hover:underline">
+        Sign Up
+      </a>
+    </p>
+
+  </div>
+
+</body>
+</html>
